@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: stockpilot
+    runtime: python
+    buildCommand: cd frontend && npm ci && npm run build && cd ../backend && pip install -r requirements.txt
+    startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: STOCKPILOT_DB
+        value: /opt/render/project/src/backend/data/stockpilot.db
+    disk:
+      name: stockpilot-db
+      mountPath: /opt/render/project/src/backend/data
+      sizeGB: 1

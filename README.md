@@ -1,8 +1,10 @@
-# StockPilot
+# StockPilot ZeroWaste
 
-StockPilot is an offline-first AI inventory assistant for small grocery and produce stores. It helps a shop owner track stock, scan receipts, forecast demand, approve purchase quantities, and measure food waste impact.
+**Offline AI Inventory Assistant for Small Food Vendors**
 
-The project was built for the Intel AI Global Impact Festival 2026. The goal is simple: give small retailers a practical forecasting tool that large chains already have, without requiring a GPU, cloud database, or enterprise software.
+StockPilot ZW is an offline-first AI inventory assistant for small grocery and produce stores. It helps a shop owner track stock, scan receipts, forecast demand, approve purchase quantities, and measure food waste impact.
+
+The project was built for the Intel AI Global Impact Festival 2026. The goal is simple: give small retailers a practical forecasting tool that large chains already have, without requiring a GPU, cloud database, or enterprise software in order to reduce one of their biggest yet overlooked issues, Food waste.
 
 Live demo:
 
